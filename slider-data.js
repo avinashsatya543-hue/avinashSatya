@@ -63,7 +63,20 @@ createSlider(
         </div>
       </div>
     </article>`,
-  { autoplay: 4000 }
+  { autoplay: 4000,
+    slidesPerView: 1,
+    spaceBetween: 15,
+
+    breakpoints: {
+      576: {
+        slidesPerView: 2,
+        spaceBetween: 20
+      },
+      992: {
+        slidesPerView: 3,
+        spaceBetween: 24
+      }
+    } }
 );
 
 
